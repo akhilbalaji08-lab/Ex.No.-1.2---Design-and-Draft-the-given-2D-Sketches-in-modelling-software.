@@ -38,6 +38,7 @@
  ## OUTPUT
  [EX1.2.pdf](https://github.com/user-attachments/files/35227486/EX1.2.pdf)
 <img width="803" height="567" alt="image" src="https://github.com/user-attachments/assets/89d2a778-c057-4353-bc68-b6af3a827299" />
+<img width="822" height="671" alt="image" src="https://github.com/user-attachments/assets/d8427e04-a80d-427e-acad-1090c842fb70" />
 
  
  ## RESULT
